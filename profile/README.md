@@ -1,45 +1,62 @@
 <div align="center">
 
-# SecMantra
+<img src="./assets/secmantra-banner.svg" alt="SecMantra — Security engineering, applied research, practical education" width="100%" />
 
-### Security engineering. Applied research. Practical education.
+<br />
 
-**Building practical tools and knowledge for more secure software and AI systems.**
+**Practical security for modern software and AI.**
 
-[Website](https://secmantra.com/) · [Projects](https://github.com/orgs/SecMantra/repositories) · [Contact](mailto:mukhiya.kumar.suresh@gmail.com)
+[**Website**](https://secmantra.com/) &nbsp;·&nbsp; [**YouTube — SecCode AI**](https://www.youtube.com/@Seccode-ai) &nbsp;·&nbsp; [**Open-source projects**](https://github.com/orgs/SecMantra/repositories) &nbsp;·&nbsp; [**Contact**](mailto:mukhiya.kumar.suresh@gmail.com)
 
 </div>
 
 ---
 
-## What we do
+## Engineering security into the way software is built
 
-SecMantra turns security research and established standards into practical engineering workflows. Our work connects application security, AI-assisted software development, and hands-on security education.
+SecMantra explores practical ways to make software and AI-assisted development more secure. We connect research, open-source tooling, and accessible education—without turning security into a box-checking exercise.
 
-| Application security | AI & agent security | Security education |
+### Our focus
+
+| **Application security** | **AI & agent security** | **Security education** |
 | :--- | :--- | :--- |
-| Evidence-driven verification, secure development practices, and developer-friendly tooling. | Exploring risks and defenses in AI-assisted and agentic software development. | Practical explanations, reproducible examples, and learning resources for developers and security practitioners. |
+| Evidence-driven verification, secure development, and actionable developer tooling. | Understanding and mitigating risks in AI coding agents and agentic workflows. | Practical tutorials, research explainers, and reproducible learning material. |
 
-## Selected open-source work
+### From research to practice
 
-### [ASVS Evidence](https://github.com/SecMantra/sm-asvs-evidence)
+```mermaid
+flowchart LR
+    A["Research & threat models"] --> B["Security tools & verification"]
+    B --> C["Evidence & practical guidance"]
+    C --> D["Videos, tutorials & education"]
+    D -. "Feedback & new questions" .-> A
+```
 
+## Open-source spotlight
+
+**[sm-asvs-evidence](https://github.com/SecMantra/sm-asvs-evidence)**  
 Exploring evidence-driven application security verification aligned with the OWASP Application Security Verification Standard.
 
-[Browse all repositories](https://github.com/orgs/SecMantra/repositories)
+[Explore all repositories](https://github.com/orgs/SecMantra/repositories)
+
+## Watch & learn
+
+**[SecCode AI on YouTube](https://www.youtube.com/@Seccode-ai)** — Short explainers, technical walkthroughs, and educational content on application security, AI coding agents, and secure engineering.
+
+[**Visit the YouTube channel →**](https://www.youtube.com/@Seccode-ai)
 
 ## How we work
 
-**Evidence over assumptions.** Support security claims with verifiable results.
-
-**Engineering over checklists.** Build security into everyday development workflows.
-
-**Clarity over hype.** Keep research and education useful, reproducible, and technically grounded.
-
-## Connect
-
-**[secmantra.com](https://secmantra.com/)** · **[Email](mailto:mukhiya.kumar.suresh@gmail.com)**
+- **Evidence over assumptions.** Claims should be supported by verifiable results.
+- **Engineering over checklists.** Security should fit real development workflows.
+- **Clarity over hype.** Useful, reproducible explanations matter more than buzzwords.
 
 ---
 
-<div align="center"><sub>SecMantra · Practical security for modern software and AI</sub></div>
+<div align="center">
+
+[secmantra.com](https://secmantra.com/) · [YouTube](https://www.youtube.com/@Seccode-ai) · [GitHub](https://github.com/orgs/SecMantra/repositories) · [Email](mailto:mukhiya.kumar.suresh@gmail.com)
+
+<sub>SecMantra · Build. Verify. Educate.</sub>
+
+</div>
