@@ -22,16 +22,6 @@ SecMantra explores practical ways to make software and AI-assisted development m
 | :--- | :--- | :--- |
 | Evidence-driven verification, secure development, and actionable developer tooling. | Understanding and mitigating risks in AI coding agents and agentic workflows. | Practical tutorials, research explainers, and reproducible learning material. |
 
-### From research to practice
-
-```mermaid
-flowchart LR
-    A["Research & threat models"] --> B["Security tools & verification"]
-    B --> C["Evidence & practical guidance"]
-    C --> D["Videos, tutorials & education"]
-    D -. "Feedback & new questions" .-> A
-```
-
 ## Open-source spotlight
 
 **[sm-asvs-evidence](https://github.com/SecMantra/sm-asvs-evidence)**  
