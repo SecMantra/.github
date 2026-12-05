@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="SecMantra: Security engineering, applied research, practical education">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1425"/><stop offset="1" stop-color="#111e32"/></linearGradient><linearGradient id="accent" x2="1" y2="1"><stop stop-color="#28b9ee"/><stop offset="1" stop-color="#19c6a6"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#31506b" stroke-opacity=".22"/></pattern></defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<g transform="translate(80 77)"><path d="M65 0 130 37v75l-65 38L0 112V37Z" fill="none" stroke="url(#accent)" stroke-width="8"/><path d="m28 63 37 24 38-24" fill="none" stroke="#36bdf0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M65 87v40" stroke="#1ac6a4" stroke-width="10" stroke-linecap="round"/></g>
+<text x="260" y="127" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="64" fill="#f2f7fc">SecMantra</text>
+<text x="263" y="175" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#9fb3c9">Security engineering. Applied research. Practical education.</text>
+<path d="M263 204h690" stroke="#35516c" stroke-width="2"/><text x="263" y="238" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#42d3bd">BUILD  /  VERIFY  /  EDUCATE</text>
+<g fill="none" stroke="#29b9dd" stroke-opacity=".55"><circle cx="1060" cy="92" r="36"/><circle cx="1060" cy="92" r="64"/><path d="M1015 92h90M1060 47v90"/></g></svg>
